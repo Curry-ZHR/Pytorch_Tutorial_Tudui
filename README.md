@@ -1,5 +1,7 @@
 # PyTorch 入门学习记录
 
+**中文** · [English](README.en.md)
+
 这是我刚开始学深度学习时，跟着小土堆的 PyTorch 入门课边看边练留下的记录。从用 `DataLoader` 读取数据，到尝试池化、激活函数和搭建网络，这里保留了当时的 TensorBoard 实验日志。
 
 ## 学习内容
